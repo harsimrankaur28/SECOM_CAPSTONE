@@ -1,7 +1,7 @@
 #  Predicting Hardware Test Failures from Sensor Data  
 **Harsimran Kaur | UC Berkeley Haas AI/ML Certificate | Capstone Assignment 20.1** 
 
-**Notebook:**[Initial report, EDA and baseline model](notebooks/eda_baseline_model.ipynb)  
+**Notebook:**[Initial report, EDA and baseline model](notebooks/EDA_capstone.ipynb)  
 ## Research question 
  
 Can production sensor data flag units that are likely to fail final testing, and which sensors should engineers check first?
@@ -77,7 +77,7 @@ In the CSV, 582 dates have the day and month swapped, so I took the correct date
 │   ├── uci-secom.csv
 │   └── secom_labels.data
 └── notebooks
-    └── 01_eda_baseline_model.ipynb
+    └── EDA_capstone.ipynb
 ```
 
 ## How to run
